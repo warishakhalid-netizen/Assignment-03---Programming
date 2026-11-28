@@ -10,17 +10,18 @@ let experience = require('../model/experience');
 router.get('/',async(req,res,next) => {
     try{
         const Experiencelist = await experience.find();
+        console.log = (Experiencelist);
+
         res.render('experience/list',{
             title:'My Bucket List',
             Experiencelist:Experiencelist
         });
     }
-    catch(err){
+    catch(err) {
         console.log(err);
-        res.render('experience/list',{
-            error: 'Error on Server'
-        });
-
+        next(err);
     }
 });
+
+module.exports = router;
 

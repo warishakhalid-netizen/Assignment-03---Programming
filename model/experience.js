@@ -14,4 +14,4 @@ let experienceModel  = mongoose.Schema({
     collection: "experiences"
 
 });
-module.export = mongoose.model('Experience', experienceModel);
+module.exports = mongoose.model('Experience', experienceModel);
