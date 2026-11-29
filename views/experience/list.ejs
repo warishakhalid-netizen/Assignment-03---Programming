@@ -7,6 +7,7 @@
         <div class="offset-md-1 col-md-10">
             <h1><%= title %></h1>
             <br>
+            <a href="/experiences/add" class="btn btn-primary" role="button">Add Experience</a>
             <table class="table table-bordered table-striped table-hover">
                 <!--Header Row-->
                 <tr>
@@ -28,6 +29,16 @@
                         <td class="text-center col-1"><%= Experiencelist[count].status %></td>
                         <td class="text-center col-2"><%= Experiencelist[count].notes %></td>
                         <td class="text-center col-1"><%= Experiencelist[count].image%></td>
+                        <td class="text-center col-1">
+                            <a href="/experiences/edit/<%= Experiencelist[count].id %>"
+                                class="btn btn-primary btn-sm"></a>
+
+                        </td>
+                        <td class="text-center col-1">
+                            <a href="/experiences/delete/<%= Experiencelist[count].id %>"
+                                class="btn btn-danger btn-sm"></a>
+                        </td>
+
                     </tr>
                     <%}%>
             </table>

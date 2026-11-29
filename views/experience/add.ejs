@@ -1,0 +1,68 @@
+<!--Include shared header and navigation-->
+<%- include ../partials/header.ejs %>
+<%- include ../partials/main_nav.ejs %>
+<!--Content for the add page-->
+<div class="container">
+    <div class="row">
+        <div class="text-center offset-md-3 col-md-6">
+            <h1><%= title %> </h1>
+            <br>
+            <form class="form" method="post">
+                <div class="form-group">
+                    <label for="nameTextField"> Experience Name </label>
+                        <input type="text" class="form-control" id="nameTextField"
+                        placeholder="Desert Camel Ride"
+                        name="name" required>
+                </div>
+                <br>
+                <div class="form-group">
+                    <label for="locationTextField"> Location </label>
+                        <input type="text" class="form-control" id="locationTextField"
+                        placeholder="Egypt"
+                        name="location" required>
+                </div>
+                <br>
+                <div class="form-group">
+                    <label for="CategoryTextField"> Category </label>
+                        <input type="text" class="form-control" id="CategoryTextField"
+                        placeholder="Travel"
+                        name="Category" required>
+                </div>
+                <br>
+                <div class="form-group">
+                    <label for="CostTextField"> Cost </label>
+                        <input type="text" class="form-control" id="CostTextField"
+                        placeholder="3600"
+                        name="Cost" required>
+                </div>
+                <br>
+                <div class="form-group">
+                    <label for="StatusTextField"> Status </label>
+                        <input type="text" class="form-control" id="StatusTextField"
+                        placeholder="Planned"
+                        name="Status" required>
+                </div>
+                <br>
+                <div class="form-group">
+                    <label for="NotesTextField"> Notes </label>
+                        <input type="text" class="form-control" id="NotesTextField"
+                        placeholder="Ride the beautiful camels native to Egypt"
+                        name="Notes" required>
+                </div>
+                <br>
+                <div class="form-group">
+                    <label for="ImageTextField"> Image URL </label>
+                        <input type="text" class="form-control" id="ImageTextField"
+                        placeholder=""
+                        name="Image">
+                </div>
+                <br>
+                <button class="btn btn-primary" type="submit"> Submit </button>
+                <a href="/experiences" class="btn btn-warning"> Cancel </a>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!--Include the shared footer-->
+<%- include ../partials/footer.ejs %>
