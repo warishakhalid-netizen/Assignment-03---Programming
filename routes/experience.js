@@ -10,7 +10,7 @@ let experience = require('../model/experience');
 router.get('/',async(req,res,next) => {
     try{
         const Experiencelist = await experience.find();
-        console.log = (Experiencelist);
+        console.log(Experiencelist);
 
         res.render('experience/list',{
             title:'My Bucket List',
@@ -20,16 +20,15 @@ router.get('/',async(req,res,next) => {
     catch(err) 
     {
         console.error(err);
-        res.render('Experience/list',{
-            error:'Error on Server'
-        })
+        next(err);
+        
     }
 });
 
 /* Create/Add Operation */
 
 /* Get Operation */
-router.get('/add', async(removeEventListener,res,next)=>{
+router.get('/add', async(req,res,next)=>{
     try{
         res.render('experience/add',{
             title: 'Add Experience'
@@ -39,15 +38,13 @@ router.get('/add', async(removeEventListener,res,next)=>{
     catch(err)
     {
         console.error(err);
-        res.render('Experience/list',{
-            error:'Error on Server'
-        })
+        next(err);
     }
 });
 /* Post Operation */
-router.post('/add', async(removeEventListener,res,next)=>{
+router.post('/add', async(req,res,next)=>{
     try{
-        let newExperience = Experience({
+        let newExperience = experience({
             "name":req.body.Name,
             "location":req.body.Location,
             "category": req.body.Category,
@@ -57,7 +54,7 @@ router.post('/add', async(removeEventListener,res,next)=>{
             "image": req.body.Image,
 
         });
-        Experience.create(newExperience).then(()=>{
+        experience.create(newExperience).then(()=>{
             res.redirect('/experiences')
 
         });
@@ -65,39 +62,35 @@ router.post('/add', async(removeEventListener,res,next)=>{
     }
     catch(err){
         console.error(err);
-        res.render('Experience/list',{
-            error:'Error on Server'
-        })
+        next(err);
     }
 });
 
 /* Update Operation */
 
 /* Get Operation */
-router.get('/edit/:id', async(removeEventListener,res,next)=>{
+router.get('/edit/:id', async(req,res,next)=>{
     try{
         const id = req.params.id;
-        const experienceToEdit = await Experience.findById(id);
-        res.render('Experience/edit',{
+        const experienceToEdit = await experience.findById(id);
+        res.render('experience/edit',{
         title: 'Edit Experience',
-        Experience: experienceToEdit
+        experience: experienceToEdit
 
         });
     }
     catch(err){
         console.error(err);
-        res.render('Experience/list',{
-            error:'Error on Server'
-        })
+        next(err);
     }
 });
 
 
 /* Post Operation */
-router.post('/edit/:id', async(removeEventListener,res,next)=>{
+router.post('/edit/:id', async(req,res,next)=>{
     try{
         let id = req.params.id;
-        let updatedExperience = Experience({
+        let updatedExperience = experience({
             "_id":id,
             "name":req.body.name,
             "location":req.body.location,
@@ -109,34 +102,30 @@ router.post('/edit/:id', async(removeEventListener,res,next)=>{
 
 
         });
-        Experience.findByIdAndUpdate(id,updatedExperience).then(()=>{
+        experience.findByIdAndUpdate(id,updatedExperience).then(()=>{
             res.redirect('/experiences')
         })
     }
     catch(err){
         console.error(err);
-        res.render('Experience/list',{
-            error:'Error on Server'
-        })
+        next(err);
     }
 });
 
 /* Delete Operation */
 
 /* Get Operation */
-router.get('/delete/:id', async(removeEventListener,res,next)=>{
+router.get('/delete/:id', async(req,res,next)=>{
     try{
         let id = req.params.id;
-        Experience.deleteOne({_id:id}).then(()=>{
+        experience.deleteOne({_id:id}).then(()=>{
             res.redirect('/experiences')
         })
 
     }
     catch(err){
         console.error(err);
-        res.render('Experience/list',{
-            error:'Error on Server'
-        })
+        next(err);
     }
 });
 
