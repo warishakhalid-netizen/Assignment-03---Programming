@@ -126,6 +126,10 @@ router.post('/edit/:id', async(removeEventListener,res,next)=>{
 /* Get Operation */
 router.get('/delete/:id', async(removeEventListener,res,next)=>{
     try{
+        let id = req.params.id;
+        Experience.deleteOne({_id:id}).then(()=>{
+            res.redirect('/experiences')
+        })
 
     }
     catch(err){
