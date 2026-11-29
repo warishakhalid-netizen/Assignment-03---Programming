@@ -1,8 +1,86 @@
 body {
-  padding: 50px;
-  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+  padding: 0;
+  font-family: Georgia,serif;
+  background-color: #FAF4EB;
+  color: #795449;
+  padding-bottom: 60px;
 }
 
 a {
-  color: #00B7FF;
+  color: #B77E87;
+}
+
+/*Website headings */
+h1,h2,h3,h4 {
+  font-family: Georgia, serif;
+  color: #795449;
+}
+.bucket-list h1{
+  font-style: italic;
+}
+/* Experience scrapbook cards */
+.experience-card {
+  background-color: #FFFFFF;
+  border: 1px solid #EBD5D5;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 3px 4px 8px #EBD5D5
+}
+
+.experience-card .card-title{
+  color: #795449;
+  font-weight:bold;
+}
+
+.experience-card i {
+  color: #B77E97;
+}
+
+/* Primary buttons */
+
+.btn-primary {
+  background-color: #B77E87;
+  border-color: #b77e87;
+  color:white;
+}
+
+.btn-primary:hover{
+  background-color: #98616B;
+  border-color: #98616B;
+}
+
+/* Delete Button */
+.btn-danger{
+  background-color: #ebd5d5;
+  border-color: #ebd5d5;
+  color: #795449;
+}
+
+.btn-danger:hover{
+  background-color: #98616B;
+  border-color: #98616B;
+  color: white;
+}
+
+.btn-primary i {
+  color:white;
+}
+
+.custom-navbar{
+  background-color: #EBD5D5;
+  padding:15px;
+  border-bottom: 1px solid #B77E87;
+}
+
+.navbar-brand{
+  color: #795449;
+  font-size: 24px;
+  font-style: italic;
+  font-weight:bold;
+}
+
+.custom-footer{
+  background-color: #ebd5d5;
+  color:#795449;
+  border-top: 1px solid #b77e87;
 }
