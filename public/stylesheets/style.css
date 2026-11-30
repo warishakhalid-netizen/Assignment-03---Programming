@@ -1,3 +1,4 @@
+/* General website styling */
 body {
   padding: 0;
   font-family: Georgia,serif;
@@ -5,7 +6,7 @@ body {
   color: #795449;
   padding-bottom: 60px;
 }
-
+/* Link colour */
 a {
   color: #B77E87;
 }
@@ -15,6 +16,7 @@ h1,h2,h3,h4 {
   font-family: Georgia, serif;
   color: #795449;
 }
+/* Bucket list heading */
 .bucket-list h1{
   font-style: italic;
 }
@@ -26,18 +28,17 @@ h1,h2,h3,h4 {
   padding: 10px;
   box-shadow: 3px 4px 8px #EBD5D5
 }
-
+/* Experience card titles */
 .experience-card .card-title{
   color: #795449;
   font-weight:bold;
 }
-
+/* Experience card icons */
 .experience-card i {
   color: #B77E97;
 }
 
 /* Primary buttons */
-
 .btn-primary {
   background-color: #B77E87;
   border-color: #b77e87;
@@ -55,7 +56,7 @@ h1,h2,h3,h4 {
   border-color: #ebd5d5;
   color: #795449;
 }
-
+/* Delete Button hover effect */
 .btn-danger:hover{
   background-color: #98616B;
   border-color: #98616B;
@@ -65,13 +66,13 @@ h1,h2,h3,h4 {
 .btn-primary i {
   color:white;
 }
-
+/* Navigation bar styling */
 .custom-navbar{
   background-color: #EBD5D5;
   padding:15px;
   border-bottom: 1px solid #B77E87;
 }
-
+/* Website name in the nav bar */
 .navbar-brand{
   color: #795449;
   font-size: 24px;

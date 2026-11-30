@@ -8,6 +8,7 @@
             <h1><%= title %> </h1>
             <br>
             <form class="form" method="post">
+                <!--Experience name-->
                 <div class="form-group">
                     <label for="nameTextField"> Experience Name </label>
                         <input type="text" class="form-control" id="nameTextField"
@@ -17,6 +18,7 @@
                         required>
                 </div>
                 <br>
+                <!--Experience location-->
                 <div class="form-group">
                     <label for="locationTextField"> Location </label>
                         <input type="text" class="form-control" id="locationTextField"
@@ -26,6 +28,7 @@
                         required>
                 </div>
                 <br>
+                <!--Experience category-->
                 <div class="form-group">
                     <label for="CategoryTextField"> Category </label>
                         <input type="text" class="form-control" id="CategoryTextField"
@@ -35,6 +38,7 @@
                         required>
                 </div>
                 <br>
+                <!--Experience cost-->
                 <div class="form-group">
                     <label for="CostTextField"> Cost </label>
                         <input type="text" class="form-control" id="CostTextField"
@@ -44,6 +48,7 @@
                         required>
                 </div>
                 <br>
+                <!--Experience status-->
                 <div class="form-group">
                     <label for="StatusTextField"> Status </label>
                         <input type="text" class="form-control" id="StatusTextField"
@@ -53,6 +58,7 @@
                         required>
                 </div>
                 <br>
+                <!--Experience notes-->
                 <div class="form-group">
                     <label for="NotesTextField"> Notes </label>
                         <textarea type="text" class="form-control" id="NotesTextField"
@@ -61,6 +67,7 @@
                         required> <%= experience.notes %> </textarea>
                 </div>
                 <br>
+                <!--Experience optional image-->
                 <div class="form-group">
                     <label for="ImageTextField"> Image URL </label>
                         <input type="text" class="form-control" id="ImageTextField"
@@ -69,6 +76,7 @@
                         value="<%= experience.image %>">
                 </div>
                 <br>
+                <!--Save cahnges or return to the bucket list-->
                 <button class="btn btn-primary" type="submit"> Submit </button>
                 <a href="/experiences" class="btn btn-warning"> Cancel </a>
             </form>

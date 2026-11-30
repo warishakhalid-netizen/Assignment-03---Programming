@@ -7,7 +7,9 @@
         <div class="text-center offset-md-3 col-md-6">
             <h1><%= title %> </h1>
             <br>
+            <!--Form for adding a new experience-->
             <form class="form" method="post">
+                <!--Experience name-->
                 <div class="form-group">
                     <label for="nameTextField"> Experience Name </label>
                         <input type="text" class="form-control" id="nameTextField"
@@ -15,6 +17,7 @@
                         name="name" required>
                 </div>
                 <br>
+                <!--Experience location-->
                 <div class="form-group">
                     <label for="locationTextField"> Location </label>
                         <input type="text" class="form-control" id="locationTextField"
@@ -22,6 +25,7 @@
                         name="location" required>
                 </div>
                 <br>
+                <!--Experience category-->
                 <div class="form-group">
                     <label for="CategoryTextField"> Category </label>
                         <input type="text" class="form-control" id="CategoryTextField"
@@ -29,6 +33,7 @@
                         name="Category" required>
                 </div>
                 <br>
+                <!--Experience cost-->
                 <div class="form-group">
                     <label for="CostTextField"> Cost </label>
                         <input type="text" class="form-control" id="CostTextField"
@@ -36,6 +41,7 @@
                         name="Cost" required>
                 </div>
                 <br>
+                <!--Experience status-->
                 <div class="form-group">
                     <label for="StatusTextField"> Status </label>
                         <input type="text" class="form-control" id="StatusTextField"
@@ -43,6 +49,7 @@
                         name="Status" required>
                 </div>
                 <br>
+                <!--Experience notes-->
                 <div class="form-group">
                     <label for="NotesTextField"> Notes </label>
                         <input type="text" class="form-control" id="NotesTextField"
@@ -50,6 +57,7 @@
                         name="Notes" required>
                 </div>
                 <br>
+                <!--Experience image-->
                 <div class="form-group">
                     <label for="ImageTextField"> Image URL </label>
                         <input type="text" class="form-control" id="ImageTextField"
@@ -57,6 +65,7 @@
                         name="Image">
                 </div>
                 <br>
+                <!--Submit experience or return to bucket list-->
                 <button class="btn btn-primary" type="submit"> Submit </button>
                 <a href="/experiences" class="btn btn-warning"> Cancel </a>
             </form>
