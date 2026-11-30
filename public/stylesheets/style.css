@@ -84,3 +84,19 @@ h1,h2,h3,h4 {
   color:#795449;
   border-top: 1px solid #b77e87;
 }
+
+/* Make sure that images are all the same size no inconsistencies */
+.experience-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius: 5px;
+  margin-bottom:15px;
+}
+
+/* Style the homepage images */
+.home-image{
+  width: 100%;
+  height:200px;
+  object-fit:cover;
+}

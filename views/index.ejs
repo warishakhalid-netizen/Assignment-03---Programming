@@ -1,7 +1,71 @@
 <!--Include shared header and navigation-->
 <%- include partials/header.ejs %>
 <%- include partials/main_nav.ejs %>
-    <h1><%= title %></h1>
-    <p>Welcome to <%= title %></p>
+    
+<main class="container text-center py-5">
+    <h1>
+        <i class="fa-solid fa-heart me-2"></i>
+        Welcome to Somewhere Someday!
+    </h1>
+    <p class="lead mt-3">
+        A personal bucket list to collect your dreams,
+        plan new experiences and create unforgettable memories.
+    </p>
+    <!--Add Navigation buttons-->
+    <a href="/experiences" class="btn btn-primary mt-3">
+        <i class="fa-solid fa-book-open me-2"></i>
+        View My Bucket List!
+    </a>
+    <a href="/experiences/add" class="btn btn-primary mt-3">
+        <i class="fa-solid fa-plus me-2"></i>
+        Add an Experience or Memory!
+    </a>
+    <br>
+    <br>
+
+    <!--Homepage photographs-->
+    <div class="row mt-4">
+        <div class="col-md-4 mb-3">
+            <img src="/images/tulip-field.jpg"
+            class="img-fluid rounded home-image"
+            alt="">
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <img src="/images/northernlights.jpg"
+            class="img-fluid rounded home-image"
+            alt="">
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <img src="/images/hot-air-balloon.jpg"
+            class="img-fluid rounded home-image"
+            alt="Hot air balloon ride">
+        </div>
+    </div>
+
+    <!--Include the main features of the application-->
+    <div class="row mt-5">
+        <div class="col-md-4 mb-4">
+            <i class="fa-solid fa-heart fa-3x"></i>
+            <h3 class="mt-3">Dream</h3>
+            <p> Save experiences and destinations on your digital bucket list.</p>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <i class="fa-solid fa-calendar fa-3x"></i>
+            <h3 class="mt-3">Plan</h3>
+            <p> Organize your experiences by location, category and estimated cost.</p>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <i class="fa-solid fa-circle-check fa-3x"></i>
+            <h3 class="mt-3">Experience</h3>
+            <p> Update your progress as your dreams become reality.</p>
+        </div>
+
+
+    </div>
+</main>
 <!--Include the shared footer-->
 <%- include partials/footer.ejs %>
